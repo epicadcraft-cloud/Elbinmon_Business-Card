@@ -171,9 +171,12 @@ body {
 
 /* Frosted Feature Agency Pill */
 .agency-feature-pill {
-  width: 100%;
-  max-width: 345px;
-  padding: clamp(10px, 1.6vh, 13px) clamp(14px, 2.5vw, 20px);
+  width: max-content;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: clamp(10px, 1.5vh, 13px) clamp(14px, 2.5vw, 20px);
   background: var(--pill-bg);
   backdrop-filter: blur(24px);
   -webkit-backdrop-filter: blur(24px);
@@ -181,13 +184,7 @@ body {
   border-radius: 9999px;
   text-decoration: none;
   color: #ffffff;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  box-shadow: 
-    0 10px 28px -5px rgba(0, 0, 0, 0.35),
-    inset 0 1px 1px var(--pill-specular);
+  box-shadow: 0 10px 28px -5px rgba(0, 0, 0, 0.35), inset 0 1px 1px var(--pill-specular);
   transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
   margin-bottom: clamp(14px, 2.5vh, 22px);
 }
