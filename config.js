@@ -12,7 +12,7 @@ const CARD_CONFIG = {
   title: "CEO and Founder of Epic Adcraft",
 
   // Agency Pill Text (ഫ്രോസ്റ്റഡ് പില്ലിൽ കാണിക്കേണ്ട വാചകം)
-  agencyHeadline: "Explore Epic Adcraft<br>Digital Marketing",
+  agencyHeadline: "Explore Epic Adcraft Digital Marketing",
   agencyUrl: "https://epicadcraft.com",
 
   // Contact Numbers (മൊബൈൽ & വാട്സാപ്പ് നമ്പറുകൾ)
